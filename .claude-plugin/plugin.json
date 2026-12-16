@@ -1,0 +1,14 @@
+{
+  "name": "pid-to-3d-video",
+  "version": "1.0.0",
+  "description": "Turn a PFD or P&ID into a 3D animated process walkthrough: MP4 video with captions, subtitles and music, narration script, thumbnail and interactive 3D page. three.js engine, cutaways, animated flows, 'illustrative' tags for units not in the diagram.",
+  "author": {
+    "name": "Oluwatobi Benjamin Olarewaju",
+    "url": "https://github.com/oluwatobiolarewaju2025-collab"
+  },
+  "homepage": "https://github.com/oluwatobiolarewaju2025-collab/pid-to-3D-video",
+  "repository": "https://github.com/oluwatobiolarewaju2025-collab/pid-to-3D-video",
+  "license": "MIT",
+  "keywords": ["process-engineering", "pfd", "p&id", "3d-animation", "explainer-video", "three.js", "biogas"],
+  "skills": "./skills/"
+}

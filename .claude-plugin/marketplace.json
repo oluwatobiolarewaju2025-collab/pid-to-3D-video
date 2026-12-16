@@ -1,0 +1,22 @@
+{
+  "name": "pid-to-3d-video",
+  "description": "Turn a PFD or P&ID into a 3D animated process walkthrough video, narration script, thumbnail and interactive page.",
+  "owner": {
+    "name": "Oluwatobi Benjamin Olarewaju"
+  },
+  "plugins": [
+    {
+      "name": "pid-to-3d-video",
+      "displayName": "PFD / P&ID to 3D walkthrough video",
+      "source": "./",
+      "skills": [
+        "./skills/pid-to-3d-video"
+      ],
+      "strict": false,
+      "description": "Turn a PFD or P&ID into a 3D animated process walkthrough: MP4 video with captions, subtitles and music, narration script, thumbnail and interactive 3D page.",
+      "category": "process-engineering",
+      "tags": ["pfd", "p&id", "3d", "animation", "video", "process-engineering"],
+      "license": "MIT"
+    }
+  ]
+}

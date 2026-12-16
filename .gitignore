@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+out/
+stills/
+clips/
+.cache/
+skills/pid-to-3d-video/engine/vendor/
+skills/pid-to-3d-video/.cache/
+# music: bring your own track (stock-music licences usually forbid sharing the file)
+skills/pid-to-3d-video/assets/music/*.mp3
+skills/pid-to-3d-video/assets/music/*.wav
+skills/pid-to-3d-video/assets/music/*.m4a
+skills/pid-to-3d-video/assets/music/*.ogg
+skills/pid-to-3d-video/assets/sfx/*.mp3
+skills/pid-to-3d-video/assets/sfx/*.wav
+skills/pid-to-3d-video/assets/sfx/*.m4a
+skills/pid-to-3d-video/assets/sfx/*.ogg
+*.mp4
+*.zip

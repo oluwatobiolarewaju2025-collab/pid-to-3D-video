@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>__TITLE__</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--HEAD_EXTRA-->
+<style>
+  html,body{margin:0;height:100%;background:#0e1316;color:#e6ecef;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden}
+  #wrap{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+  #out{width:min(100vw,calc((100vh - 70px)*16/9));height:auto;display:block;background:#000;border-radius:6px}
+  #bar{display:flex;align-items:center;gap:10px;width:min(100vw,calc((100vh - 70px)*16/9));box-sizing:border-box;padding:0 6px;flex-wrap:wrap}
+  #bar button{background:#1f2a31;color:#e6ecef;border:1px solid #33424c;border-radius:6px;padding:6px 10px;font:500 13px Inter,system-ui,sans-serif;cursor:pointer;min-height:32px}
+  #bar button:hover{background:#2a3a44}
+  #bar button.on{background:#e0b12a;color:#151a1d;border-color:#e0b12a}
+  #bar button:focus-visible,#scrub:focus-visible{outline:2px solid #e0b12a;outline-offset:2px}
+  #scrub{flex:1;min-width:160px;accent-color:#e0b12a}
+  #time{font:500 13px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;color:#9fb0ba;min-width:86px;text-align:right}
+  #scenes{display:flex;gap:6px;flex-wrap:wrap}
+  body.render #bar{display:none}
+  body.render #wrap{display:block}
+  body.render #out{width:1920px;border-radius:0}
+</style>
+<script type="importmap">{"imports":{"three":"__THREE__"}}</script>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="out" width="1920" height="1080"></canvas>
+  <div id="bar">
+    <button id="play">Pause</button>
+    <input id="scrub" type="range" min="0" max="80" step="0.01" value="0" aria-label="Time">
+    <span id="time">0.0 s</span>
+    <div id="scenes"></div>
+  </div>
+</div>
+<script type="module">
+/*__BOOT__*/
+</script>
+</body>
+</html>
